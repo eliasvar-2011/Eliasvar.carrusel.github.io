@@ -1,0 +1,18 @@
+.carrusel {
+    display: flex;
+    overflow-x: scroll;
+    flex-wrap: nowrap;
+    width: 100%;
+    overflow-y: hidden;
+}
+.cosa {
+    flex: 0 0 1vw;
+    height: 400px;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    color: white;
+    margin: 5px;
+}
